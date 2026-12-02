@@ -1,4 +1,4 @@
 :HL["/Teacher-s-Desk/_next/static/css/b86b764b626f0b8c.css","style"]
 :HL["/Teacher-s-Desk/_next/static/css/07bbd20ea765b21a.css","style"]
-:HL["/Teacher-s-Desk/_next/static/css/ed742909373bdd1a.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"bjNHYAFxX-UQcggI7SsDB"}
+:HL["/Teacher-s-Desk/_next/static/css/724b378f27d8fb01.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"rNqPglpjEonLvyoO_LyK6"}
